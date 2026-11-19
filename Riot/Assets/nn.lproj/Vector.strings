@@ -2042,7 +2042,7 @@
 "room_access_space_chooser_other_spaces_section_info" = "Dette er truleg ting som andre administratorar av %@ er med i.";
 "room_suggestion_settings_screen_nav_title" = "Føreslå rom";
 "room_suggestion_settings_screen_title" = "Gjer eit rom føreslått i eit område";
-"room_suggestion_settings_screen_message" = "Føreslåtte rom vert framheva for medlemmane i området som gode rom å gå inn i.";
+"room_suggestion_settings_screen_message" = "Føreslåtte rom vert framheva for medlemane i området som gode rom å gå inn i.";
 "event_formatter_message_deleted" = "Meldinga er sletta";
 "network_offline_title" = "Du er fråkopla";
 "network_offline_message" = "Du er fråkopla. Sjekk tilkoplinga di.";
@@ -2068,7 +2068,7 @@
 "service_terms_modal_table_header_identity_server" = "VILKÅR FOR IDENTITETSTENAREN";
 "service_terms_modal_table_header_integration_manager" = "VILKÅR FOR INTEGRASJONSHANDSAMAREN";
 "service_terms_modal_description_identity_server" = "Dette gjer at folk kan finna deg om dei har telefonnummeret eller e-postadressa di lagra i kontaktane på telefonen sin.";
-"service_terms_modal_description_integration_manager" = "Dette gjer at du kan bruka botar, bruer, modular og klistremerkepakkar.";
+"service_terms_modal_description_integration_manager" = "Dette gjer at du kan bruka botar, bruer, modular og klistermerkepakkar.";
 "service_terms_modal_information_title_identity_server" = "Identitetstenar";
 "service_terms_modal_information_title_integration_manager" = "Integrasjonshandsamar";
 "service_terms_modal_information_description_identity_server" = "Ein identitetstenar hjelper deg å finna kontaktane dine ved å slå opp telefonnummeret eller e-postadressa deira for å sjå om dei alt har ein konto.";
@@ -2082,8 +2082,8 @@
 "key_verification_alert_title" = "Du har uverifiserte økter";
 "key_verification_alert_body" = "Gå gjennom dei for å sikra at kontoen din er trygg.";
 "device_verification_self_verify_wait_information" = "Verifiser denne økta frå ei av dei andre øktene dine, slik at ho får tilgang til krypterte meldingar.\n\nBruk den nyaste %@ på dei andre einingane dine:";
-"device_verification_self_verify_open_on_other_device_title" = "Opna %@ på den andre eininga di";
-"device_verification_self_verify_open_on_other_device_information" = "Du må verifisera denne økta for å lesa den sikre meldingshistorikken din.\n\nOpna Element på ei av dei andre einingane dine og følg instruksjonane.";
+"device_verification_self_verify_open_on_other_device_title" = "Opne %@ på den andre eininga di";
+"device_verification_self_verify_open_on_other_device_information" = "Du må verifisera denne økta for å lesa den sikre meldingshistorikken din.\n\nOpne Element på ei av dei andre einingane dine og følg instruksjonane.";
 "device_verification_self_verify_wait_recover_secrets_additional_help" = "Har du ikkje tilgang til ei eksisterande %@-økt?";
 "key_verification_verify_qr_code_scan_code_other_device_action" = "Skann med denne eininga";
 "key_verification_scan_qr_code_title" = "Skann QR-kode";
@@ -2091,14 +2091,14 @@
 "key_verification_scan_qr_code_information_other_device" = "Rett kameraet mot QR-koden som vert vist på den andre eininga di, for å verifisera denne økta";
 "key_verification_scan_qr_code_information_other_session" = "Rett kameraet mot QR-koden som vert vist på den andre eininga di, for å verifisera økta di";
 "key_verification_scan_qr_code_information_new_session" = "Rett kameraet mot QR-koden som vert vist på den andre eininga di, for å verifisera den nye økta di";
-"create_room_type_restricted" = "Medlemmar av området";
+"create_room_type_restricted" = "Medlemar av området";
 "create_room_section_footer_type_private" = "Berre inviterte kan finna og gå inn.";
 "create_room_section_footer_type_restricted" = "Alle i området kan finna og gå inn.";
 "create_room_section_footer_type_public" = "Alle kan finna og gå inn, ikkje berre folk i området.";
 "create_room_promotion_header" = "FRAMHEVING";
 "create_room_show_in_directory_footer" = "Dette hjelper folk å finna og gå inn.";
-"create_room_suggest_room" = "Føreslå for medlemmar av området";
-"create_room_suggest_room_footer" = "Føreslåtte rom vert framheva for medlemmane i området som gode rom å gå inn i.";
+"create_room_suggest_room" = "Føreslå for medlemar av området";
+"create_room_suggest_room_footer" = "Føreslåtte rom vert framheva for medlemane i området som gode rom å gå inn i.";
 "create_room_processing" = "Opprettar rommet";
 "room_info_back_button_title" = "Rominfo";
 "launch_loading_generic" = "Synkroniserer samtalane dine";
@@ -2117,7 +2117,7 @@
 "share_invite_link_room_text" = "Hei, ver med i dette rommet på %@";
 "share_invite_link_space_text" = "Hei, ver med i dette området på %@";
 "room_invite_to_space_option_title" = "Til %@";
-"room_invite_to_space_option_detail" = "Dei kan utforska %@, men vert ikkje medlemmar av %@.";
+"room_invite_to_space_option_detail" = "Dei kan utforska %@, men vert ikkje medlemar av %@.";
 "room_invite_to_room_option_title" = "Berre til dette rommet";
 "room_invite_to_room_option_detail" = "Dei vert ikkje med i %@.";
 "room_invite_not_enough_permission" = "Du har ikkje løyve til å invitera folk til dette rommet";
@@ -2131,7 +2131,7 @@
 "leave_space_title" = "Forlat %@";
 "leave_space_message" = "Er du viss på at du vil forlata %@? Vil du òg forlata alle rom og område i dette området?";
 "leave_space_message_admin_warning" = "Du er administrator i dette området. Sjå til at du har overført administratorrettane til eit anna medlem før du går ut.";
-"leave_space_only_action" = "Ikkje forlat nokon rom";
+"leave_space_only_action" = "Ikkje forlat noko rom";
 "leave_space_and_all_rooms_action" = "Forlat alle rom og område";
 "spaces_explore_rooms" = "Utforsk rom";
 "spaces_explore_rooms_format" = "Utforsk %@";
@@ -2195,7 +2195,7 @@
 "spaces_creation_sharing_type_me_and_teammates_title" = "Meg og kollegaene mine";
 "spaces_creation_sharing_type_me_and_teammates_detail" = "Eit privat område for deg og kollegaene dine";
 "spaces_creation_add_rooms_title" = "Kva vil du leggja til?";
-"spaces_creation_add_rooms_message" = "Sidan dette området berre er for deg, får ingen beskjed. Du kan leggja til fleire seinare.";
+"spaces_creation_add_rooms_message" = "Sidan dette området berre er for deg, får ingen melding. Du kan leggja til fleire seinare.";
 "spaces_creation_invite_by_username" = "Inviter med brukarnamn";
 "spaces_creation_invite_by_username_title" = "Inviter teamet ditt";
 "spaces_creation_invite_by_username_message" = "Du kan òg invitera dei seinare.";
@@ -2229,7 +2229,7 @@
 "voice_message_broadcast_in_progress_message" = "Du kan ikkje starta ei talemelding medan du tek opp ei direktesending. Avslutt direktesendinga for å byrja å spela inn ei talemelding";
 "voice_broadcast_unauthorized_title" = "Klarte ikkje å starta ei ny talesending";
 "voice_broadcast_permission_denied_message" = "Du har ikkje løyve til å starta ei talesending i dette rommet. Kontakt ein romadministrator for å få utvida løyva dine.";
-"voice_broadcast_blocked_by_someone_else_message" = "Nokon andre tek alt opp ei talesending. Vent til talesendinga deira er slutt før du startar ei ny.";
+"voice_broadcast_blocked_by_someone_else_message" = "Nokre andre tek alt opp ei talesending. Vent til talesendinga deira er slutt før du startar ei ny.";
 "voice_broadcast_already_in_progress_message" = "Du tek alt opp ei talesending. Avslutt den noverande talesendinga for å starta ei ny.";
 "voice_broadcast_playback_loading_error" = "Klarte ikkje å spela av denne talesendinga.";
 "voice_broadcast_playback_lock_screen_placeholder" = "Talesending";
@@ -2266,7 +2266,7 @@
 "all_chats_empty_space_information" = "Område er ein ny måte å gruppera rom og folk på. Legg til eit eksisterande rom eller opprett eit nytt med knappen nede til høgre.";
 "all_chats_empty_view_information" = "Den trygge alt-i-eitt-chatteappen for team, vener og organisasjonar. Opprett ein chatt eller gå inn i eit eksisterande rom for å koma i gang.";
 "all_chats_empty_list_placeholder_title" = "Du har fått med deg alt.";
-"all_chats_empty_unreads_placeholder_message" = "Her dukkar dei ulesne meldingane dine opp når du har nokon.";
+"all_chats_empty_unreads_placeholder_message" = "Her dukkar dei ulesne meldingane dine opp når du har nokre.";
 "all_chats_nothing_found_placeholder_message" = "Prøv å justera søket ditt.";
 "room_recents_recently_viewed_section" = "Nyleg vist";
 "all_chats_user_menu_accessibility_label" = "Brukarmeny";
@@ -2289,8 +2289,8 @@
 "poll_history_past_segment_title" = "Tidlegare røystingar";
 "poll_history_no_active_poll_text" = "Det er ingen aktive røystingar i dette rommet";
 "poll_history_no_past_poll_text" = "Det er ingen tidlegare røystingar i dette rommet";
-"poll_history_no_active_poll_period_text" = "Det har ikkje vore nokon aktive røystingar dei siste %@ dagane. Last inn fleire røystingar for å sjå røystingar frå tidlegare månader";
-"poll_history_no_past_poll_period_text" = "Det har ikkje vore nokon røystingar dei siste %@ dagane. Last inn fleire røystingar for å sjå røystingar frå tidlegare månader";
+"poll_history_no_active_poll_period_text" = "Det har ikkje vore nokre aktive røystingar dei siste %@ dagane. Last inn fleire røystingar for å sjå røystingar frå tidlegare månader";
+"poll_history_no_past_poll_period_text" = "Det har ikkje vore nokre røystingar dei siste %@ dagane. Last inn fleire røystingar for å sjå røystingar frå tidlegare månader";
 "poll_history_detail_view_in_timeline" = "Vis røystinga i tidslina";
 "poll_history_load_more" = "Last inn fleire røystingar";
 "poll_history_fetching_error" = "Feil ved henting av røystingar.";
@@ -2395,7 +2395,7 @@
 "user_session_view_details" = "Vis detaljar";
 "user_session_learn_more" = "Lær meir";
 "user_session_verified_additional_info" = "Den noverande økta di er klar for sikre meldingar.";
-"user_session_unverified_additional_info" = "Verifiser den noverande økta di for betre sikre meldingar.";
+"user_session_unverified_additional_info" = "Verifiser den noverande økta di for sikrare meldingar.";
 "user_session_verification_unknown_additional_info" = "Verifiser den noverande økta di for å sjå verifiseringsstatusen til denne økta.";
 "user_other_session_unverified_additional_info" = "Verifiser eller logg ut av denne økta for best tryggleik og pålitelegheit.";
 "user_other_session_permanently_unverified_additional_info" = "Denne økta støttar ikkje kryptering og kan difor ikkje verifiserast.";
@@ -2406,14 +2406,14 @@
 "user_session_verified_session_title" = "Verifiserte økter";
 "user_session_verified_session_description" = "Verifiserte økter er alle stader du brukar Element etter å ha skrive inn passordfrasen din eller stadfesta identiteten din med ei anna verifisert økt.\n\nDet tyder at du har alle nøklane som trengst for å låsa opp dei krypterte meldingane dine og stadfesta overfor andre brukarar at du stoler på denne økta.";
 "user_session_unverified_session_title" = "Uverifisert økt";
-"user_session_unverified_session_description" = "Uverifiserte økter er økter som har logga inn med innloggingsopplysningane dine, men som ikkje er kryssverifiserte.\n\nDu bør vera særleg nøye med å sjå til at du kjenner att desse øktene, sidan dei kan tyda på at nokon brukar kontoen din utan løyve.";
+"user_session_unverified_session_description" = "Uverifiserte økter er økter som du har logga inn på med innloggingsopplysningane dine, men som ikkje er kryssverifiserte.\n\nDu bør vera særleg nøye med å sjå til at du kjenner att desse øktene, sidan dei kan tyda på at nokon brukar kontoen din utan løyve.";
 "user_session_permanently_unverified_session_description" = "Denne økta støttar ikkje kryptering, så ho kan ikkje verifiserast.\n\nDu kan ikkje vera med i rom der kryptering er slått på, når du brukar denne økta.\n\nFor best tryggleik og personvern rår vi deg til å bruka Matrix-klientar som støttar kryptering.";
 "user_session_inactive_session_title" = "Inaktive økter";
 "user_session_inactive_session_description" = "Inaktive økter er økter du ikkje har brukt på ei stund, men som framleis får krypteringsnøklar.\n\nÅ fjerna inaktive økter gjev betre tryggleik og yting, og gjer det lettare for deg å sjå om ei ny økt er mistenkjeleg.";
 "user_session_rename_session_title" = "Endra namn på økter";
 "user_session_rename_session_description" = "Andre brukarar i direktemeldingar og rom du er med i, kan sjå ei fullstendig liste over øktene dine.\n\nDette gjev dei tryggleik for at det verkeleg er deg dei snakkar med, men det tyder òg at dei kan sjå namnet du skriv inn på økta her.";
 "user_other_session_security_recommendation_title" = "Andre økter";
-"user_other_session_unverified_sessions_header_subtitle" = "Verifiser øktene dine for betre sikre meldingar, eller logg ut av dei du ikkje kjenner att eller ikkje brukar lenger.";
+"user_other_session_unverified_sessions_header_subtitle" = "Verifiser øktene dine for sikrare meldingar, eller logg ut av dei du ikkje kjenner att eller ikkje brukar lenger.";
 "user_other_session_current_session_details" = "Den noverande økta di";
 "user_other_session_verified_sessions_header_subtitle" = "For best tryggleik bør du logga ut av alle økter du ikkje kjenner att eller ikkje brukar lenger.";
 "user_other_session_filter" = "Filtrer";
@@ -2462,7 +2462,7 @@
 "wysiwyg_composer_action_minimise_action" = "Gjer skrivefeltet mindre";
 "wysiwyg_composer_action_maximise_action" = "Gjer skrivefeltet større";
 "wysiwyg_composer_start_action_media_picker" = "Biletbibliotek";
-"wysiwyg_composer_start_action_stickers" = "Klistremerke";
+"wysiwyg_composer_start_action_stickers" = "Klistermerke";
 "wysiwyg_composer_start_action_attachments" = "Vedlegg";
 "wysiwyg_composer_start_action_polls" = "Røystingar";
 "wysiwyg_composer_start_action_location" = "Plassering";
@@ -2495,7 +2495,7 @@
 "message_reply_to_sender_sent_their_location" = "har delt plasseringa si.";
 "message_reply_to_sender_sent_their_live_location" = "Direkte plassering.";
 "attachment_size_prompt_title" = "Stadfest storleiken som skal sendast";
-"attachment_size_prompt_message" = "Du kan slå dette av i innstillingane.";
+"attachment_size_prompt_message" = "Du kan slå av dette i innstillingane.";
 "attachment_small_with_resolution" = "Liten %@ (~%@)";
 "attachment_medium_with_resolution" = "Middels %@ (~%@)";
 "attachment_large_with_resolution" = "Stor %@ (~%@)";
