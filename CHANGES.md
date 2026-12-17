@@ -1,3 +1,10 @@
+## Changes in 1.11.42 (2026-12-17)
+
+🙌 Improvements
+
+- Crypto: Update crypto SDK to 0.21.0. ([#8043](https://github.com/element-hq/element-ios/pull/8043))
+
+
 ## Changes in 1.11.41 (2026-09-24)
 
 No significant changes.
