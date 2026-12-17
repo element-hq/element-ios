@@ -2734,6 +2734,9 @@
 "room_member_power_level_owner_in" = "Ägare i %@";
 "room_participants_leave_not_allowed_for_last_owner_msg" = "Du kan inte lämna rummet eftersom du är den enda ägaren av det.";
 "verification_required_banner_title" = "Verifiera den här enheten";
-"verification_required_banner_description" = "Efter oktober 2026 kommer overifierade enheter inte kunna skicka eller ta emot meddelanden";
+"verification_required_banner_description" = "Snart, kommer overifierade enheter inte kunna skicka eller ta emot meddelanden";
 "verification_required_banner_learn_more" = "Läs mer";
 "verification_required_banner_verify_button" = "Verifiera nu";
+"migration_banner_title" = "Ladda ner Element X";
+"migration_banner_download_button" = "Ladda ner app";
+"migration_banner_body" = "Snabbare synkronisering, en renare design och nya funktioner som du inte hittar här. Appen Element Classic kommer snart att fasas ut, så nu är det dags att byta.";
