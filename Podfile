@@ -13,6 +13,7 @@ use_frameworks!
 def import_MatrixSDK
   pod 'MatrixSDK', :path => 'matrix-ios-sdk/MatrixSDK.podspec', :inhibit_warnings => false
   pod 'MatrixSDK/JingleCallStack', :path => 'matrix-ios-sdk/MatrixSDK.podspec', :inhibit_warnings => false
+  pod 'MatrixSDKCrypto', :podspec => 'matrix-ios-sdk/MatrixSDKCrypto.podspec'
 end
 
 ########################################
